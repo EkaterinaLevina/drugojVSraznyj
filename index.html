@@ -1,0 +1,1588 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Другие vs Разные — Casa Russa a Roma · Livello B1</title>
+<style>
+  html {
+    font-size: 20px;
+    box-sizing: border-box;
+  }
+  *, *::before, *::after {
+    box-sizing: inherit;
+  }
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #f8f7fc;
+    font-family: Georgia, "Times New Roman", Times, serif;
+    color: #18181b;
+    overflow-x: hidden;
+  }
+
+  #rus-trainer-tilda-widget {
+    position: relative;
+    font-family: Georgia, "Times New Roman", Times, serif;
+    color: #18181b;
+    background-color: #f8f7fc;
+    max-width: 1020px;
+    margin: 0 auto;
+    padding: 0.9rem 4% 2.4rem 4%;
+    overflow-x: hidden;
+    overflow-wrap: break-word;
+    line-height: 1.6;
+  }
+
+  #rus-trainer-tilda-widget * {
+    font-family: inherit;
+    box-sizing: border-box;
+  }
+
+  #rus-trainer-tilda-widget .ru-text,
+  #rus-trainer-tilda-widget .ru-text * {
+    font-style: normal !important;
+  }
+
+  /* Приветственная карточка */
+  #rus-trainer-tilda-widget .cr-welcome {
+    position: relative;
+    background: #ffffff;
+    border-radius: 14px;
+    border-top: 6px solid #26008C;
+    box-shadow: 0 6px 24px rgba(38, 0, 140, 0.08);
+    padding: 1.25rem 1.35rem;
+    margin-bottom: 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+  }
+
+  #rus-trainer-tilda-widget .cr-welcome-pin {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: #9E1B24;
+    box-shadow: 0 2px 5px rgba(158, 27, 36, 0.4);
+  }
+
+  #rus-trainer-tilda-widget .cr-fairy-avatar {
+    flex: 0 0 92px;
+    width: 92px;
+    height: 92px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #C59B27;
+    background: #fdf8ea;
+  }
+
+  #rus-trainer-tilda-widget .cr-speech-bubble {
+    flex: 1 1 auto;
+    min-width: 0;
+    background: #fdf8ea;
+    border: 2px solid #C59B27;
+    border-radius: 12px;
+    padding: 0.9rem 1.1rem;
+  }
+
+  #rus-trainer-tilda-widget .cr-bubble-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.4rem;
+    margin-bottom: 0.35rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.07em;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+
+  #rus-trainer-tilda-widget .cr-brand-tag {
+    color: #26008C;
+  }
+
+  #rus-trainer-tilda-widget .cr-teacher-tag {
+    color: #9a7412;
+  }
+
+  #rus-trainer-tilda-widget .cr-speech-text {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #18181b;
+  }
+
+  /* Панель управления */
+  #rus-trainer-tilda-widget .cr-toolbar,
+  #rus-trainer-tilda-widget .cr-bottom-bar {
+    background: #ffffff;
+    border: 1px solid #e4e1f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(24, 24, 27, 0.07);
+    padding: 0.65rem 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem;
+  }
+
+  #rus-trainer-tilda-widget .cr-toolbar {
+    position: sticky;
+    top: 0.5rem;
+    z-index: 90;
+    margin-bottom: 1.3rem;
+  }
+
+  #rus-trainer-tilda-widget .cr-bottom-bar {
+    margin-top: 1.4rem;
+    border-top: 3px solid #26008C;
+  }
+
+  #rus-trainer-tilda-widget .cr-toolbar-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  #rus-trainer-tilda-widget .cr-font-btn {
+    background: #f3f0ff;
+    color: #26008C;
+    border: 1.5px solid #26008C;
+    border-radius: 8px;
+    padding: 0.3rem 0.65rem;
+    font-size: 0.85rem;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  #rus-trainer-tilda-widget .cr-font-btn:hover {
+    background: #26008C;
+    color: #ffffff;
+  }
+
+  #rus-trainer-tilda-widget .cr-stat-pill {
+    background: #fdf8ea;
+    border: 1.5px solid #C59B27;
+    color: #18181b;
+    border-radius: 999px;
+    padding: 0.28rem 0.75rem;
+    font-size: 0.82rem;
+    font-weight: bold;
+  }
+
+  #rus-trainer-tilda-widget .cr-stat-pill.cr-err-pill {
+    background: #fdf2f3;
+    border-color: #9E1B24;
+    color: #9E1B24;
+  }
+
+  #rus-trainer-tilda-widget .cr-btn-primary {
+    background: #26008C;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.45rem 0.95rem;
+    font-size: 0.85rem;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  #rus-trainer-tilda-widget .cr-btn-primary:hover {
+    background: #1b0066;
+  }
+
+  #rus-trainer-tilda-widget .cr-btn-secondary {
+    background: #f3f0ff;
+    color: #26008C;
+    border: 1.5px solid #26008C;
+    border-radius: 8px;
+    padding: 0.4rem 0.85rem;
+    font-size: 0.85rem;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  #rus-trainer-tilda-widget .cr-btn-secondary:hover {
+    background: #26008C;
+    color: #ffffff;
+  }
+
+  /* Кнопка Scarica report: строго сплошной королевский индиго без рамки */
+  #rus-trainer-tilda-widget .cr-btn-report {
+    background: #26008C;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.45rem 0.95rem;
+    font-size: 0.85rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+
+  #rus-trainer-tilda-widget .cr-btn-report:hover {
+    background: #1b0066;
+  }
+
+  /* Карточки заданий */
+  #rus-trainer-tilda-widget .cr-card {
+    background: #ffffff;
+    border-radius: 14px;
+    border: 1px solid #e6e3f2;
+    box-shadow: 0 4px 18px rgba(24, 24, 27, 0.05);
+    padding: 1.3rem 1.4rem;
+    margin-bottom: 1.4rem;
+  }
+
+  #rus-trainer-tilda-widget .cr-card-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #f3f0ff;
+    padding-bottom: 0.75rem;
+  }
+
+  #rus-trainer-tilda-widget .cr-badge {
+    flex: 0 0 auto;
+    background: #26008C;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 0.85rem;
+    padding: 0.25rem 0.6rem;
+    border-radius: 8px;
+    letter-spacing: 0.04em;
+  }
+
+  #rus-trainer-tilda-widget .cr-task-title {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: bold;
+    color: #18181b;
+  }
+
+  #rus-trainer-tilda-widget .cr-item {
+    padding: 0.75rem 0.9rem;
+    margin-bottom: 0.65rem;
+    background: #faf9fd;
+    border: 1px solid #ebe8f5;
+    border-radius: 10px;
+  }
+
+  #rus-trainer-tilda-widget .cr-sentence {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #18181b;
+    line-height: 1.75;
+  }
+
+  #rus-trainer-tilda-widget .cr-num {
+    font-weight: bold;
+    color: #26008C;
+    margin-right: 0.3rem;
+  }
+
+  #rus-trainer-tilda-widget .cr-input {
+    display: inline-block;
+    width: 170px;
+    max-width: 100%;
+    padding: 0.22rem 0.5rem;
+    margin: 0 0.15rem;
+    border: 1.5px solid #26008C;
+    border-radius: 7px;
+    font-size: 0.92rem;
+    color: #18181b;
+    background: #ffffff;
+    vertical-align: baseline;
+  }
+
+  #rus-trainer-tilda-widget .cr-input:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(38, 0, 140, 0.14);
+  }
+
+  #rus-trainer-tilda-widget .cr-input.is-correct {
+    border-color: #15803d;
+    background: #dcfce7;
+    color: #14532d;
+    font-weight: bold;
+  }
+
+  #rus-trainer-tilda-widget .cr-input.is-wrong {
+    border-color: #9E1B24;
+    background: #fde8ea;
+    color: #9E1B24;
+  }
+
+  
+  /* Переключатель режимов Scrittura / Scelta multipla */
+  #rus-trainer-tilda-widget .cr-mode-switch {
+    display: inline-flex;
+    background: #f3f0ff;
+    border: 1.5px solid #26008C;
+    border-radius: 9px;
+    padding: 2px;
+    gap: 2px;
+  }
+
+  #rus-trainer-tilda-widget .cr-mode-btn {
+    background: transparent;
+    color: #26008C;
+    border: none;
+    border-radius: 7px;
+    padding: 0.3rem 0.7rem;
+    font-size: 0.82rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+  }
+
+  #rus-trainer-tilda-widget.mode-write .cr-mode-btn[data-mode="write"],
+  #rus-trainer-tilda-widget.mode-select .cr-mode-btn[data-mode="select"] {
+    background: #26008C;
+    color: #ffffff;
+  }
+
+  #rus-trainer-tilda-widget .cr-gap-slot {
+    position: relative;
+    display: inline-block;
+    vertical-align: baseline;
+    margin: 0 0.15rem;
+  }
+
+  #rus-trainer-tilda-widget.mode-write .cr-gap-slot .cr-write-wrap {
+    display: inline-block;
+  }
+  #rus-trainer-tilda-widget.mode-write .cr-gap-slot .cr-select-wrap {
+    display: none;
+  }
+  #rus-trainer-tilda-widget.mode-select .cr-gap-slot .cr-write-wrap {
+    display: none;
+  }
+  #rus-trainer-tilda-widget.mode-select .cr-gap-slot .cr-select-wrap {
+    display: inline-block;
+  }
+
+  /* Кастомный выпадающий список */
+  #rus-trainer-tilda-widget .cr-dropdown {
+    position: relative;
+    display: inline-block;
+  }
+
+  #rus-trainer-tilda-widget .cr-dd-trigger {
+    display: inline-block;
+    min-width: 145px;
+    min-height: 1.85rem;
+    padding: 0.2rem 1.65rem 0.2rem 0.55rem;
+    background: #ffffff;
+    border: 1.5px solid #26008C;
+    border-radius: 7px;
+    text-align: left;
+    font-size: 0.92rem;
+    line-height: 1.35;
+    color: #18181b;
+    cursor: pointer;
+    position: relative;
+    vertical-align: baseline;
+    user-select: none;
+  }
+
+  #rus-trainer-tilda-widget .cr-dd-trigger::after {
+    content: "▾";
+    position: absolute;
+    right: 0.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #26008C;
+    font-size: 0.9rem;
+    pointer-events: none;
+  }
+
+  #rus-trainer-tilda-widget .cr-dd-trigger.is-correct {
+    border-color: #15803d;
+    background-color: #dcfce7;
+    color: #14532d;
+    font-weight: bold;
+  }
+
+  #rus-trainer-tilda-widget .cr-dd-trigger.is-wrong {
+    border-color: #9E1B24;
+    background-color: #fde8ea;
+    color: #9E1B24;
+    font-weight: bold;
+  }
+
+  #rus-trainer-tilda-widget .cr-dd-menu {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: calc(100% + 4px);
+    z-index: 999;
+    min-width: 165px;
+    background: #ffffff;
+    border: 2px solid #26008C;
+    border-radius: 10px;
+    box-shadow: 0 12px 28px rgba(24, 24, 27, 0.22);
+    padding: 0.25rem;
+  }
+
+  #rus-trainer-tilda-widget .cr-dd-option {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 0.4rem 0.65rem;
+    font-size: 0.9rem;
+    color: #18181b;
+    cursor: pointer;
+    line-height: 1.35;
+    white-space: nowrap;
+  }
+
+  #rus-trainer-tilda-widget .cr-dd-option:hover {
+    background: #f3f0ff;
+    color: #26008C;
+  }
+
+  
+  /* Кликабельные слова без подчёркивания (перевод по клику) */
+  #rus-trainer-tilda-widget .cr-glossary-hint-bar {
+    display: block;
+    font-size: 0.78rem;
+    color: #7c5c0c;
+    background: #fdf8ea;
+    border: 1px solid #e6d6a2;
+    border-radius: 8px;
+    padding: 0.45rem 0.75rem;
+    margin-bottom: 1rem;
+    line-height: 1.4;
+  }
+
+  #rus-trainer-tilda-widget .cr-gloss-word {
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.12s, color 0.12s;
+  }
+
+  #rus-trainer-tilda-widget .cr-gloss-word:hover {
+    background-color: #f3f0ff;
+    color: #26008C;
+  }
+
+  #rus-trainer-tilda-widget .cr-gloss-word.is-active {
+    background-color: #26008C;
+    color: #ffffff;
+    padding: 0 2px;
+  }
+
+  #rus-trainer-tilda-widget .cr-gloss-popover {
+    display: none;
+    position: absolute;
+    z-index: 1100;
+    max-width: 290px;
+    background: #ffffff;
+    border: 2px solid #26008C;
+    border-radius: 10px;
+    box-shadow: 0 10px 26px rgba(24, 24, 27, 0.22);
+    padding: 0.5rem 0.75rem;
+    font-size: 0.84rem;
+    line-height: 1.38;
+    color: #18181b;
+    pointer-events: auto;
+  }
+
+  #rus-trainer-tilda-widget .cr-gloss-popover.is-visible {
+    display: block;
+  }
+
+  #rus-trainer-tilda-widget .cr-gloss-lemma {
+    display: block;
+    font-weight: bold;
+    color: #26008C;
+    margin-bottom: 0.12rem;
+  }
+
+  #rus-trainer-tilda-widget .cr-gloss-trans {
+    display: block;
+    color: #18181b;
+  }
+
+  /* Перевод (Задание 3) */
+  #rus-trainer-tilda-widget .cr-it-phrase {
+    margin: 0 0 0.45rem 0;
+    font-size: 0.95rem;
+    color: #18181b;
+    font-weight: bold;
+  }
+
+  #rus-trainer-tilda-widget .cr-textarea {
+    width: 100%;
+    min-height: 68px;
+    padding: 0.55rem 0.75rem;
+    border: 1.5px solid #d4d0e6;
+    border-radius: 8px;
+    font-size: 0.92rem;
+    line-height: 1.45;
+    color: #18181b;
+    background: #ffffff;
+    resize: vertical;
+  }
+
+  #rus-trainer-tilda-widget .cr-textarea:focus {
+    outline: none;
+    border-color: #26008C;
+    box-shadow: 0 0 0 3px rgba(38, 0, 140, 0.12);
+  }
+
+  #rus-trainer-tilda-widget .cr-trans-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.45rem;
+  }
+
+  #rus-trainer-tilda-widget .cr-model-box {
+    display: none;
+    margin-top: 0.5rem;
+    padding: 0.65rem 0.85rem;
+    background: #fdf8ea;
+    border-left: 4px solid #C59B27;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    color: #18181b;
+  }
+
+  #rus-trainer-tilda-widget .cr-model-box.is-visible {
+    display: block;
+  }
+
+  #rus-trainer-tilda-widget .cr-model-label {
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: #9a7412;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    display: block;
+    margin-bottom: 0.2rem;
+  }
+
+  /* Подсказка феечки при ошибке */
+  #rus-trainer-tilda-widget .cr-hint-box {
+    display: none;
+    margin-top: 0.5rem;
+    background: #fdf2f3;
+    border: 1.5px solid #9E1B24;
+    border-radius: 10px;
+    padding: 0.55rem 0.75rem;
+    align-items: flex-start;
+    gap: 0.6rem;
+    font-size: 0.84rem;
+    color: #18181b;
+  }
+
+  #rus-trainer-tilda-widget .cr-hint-box.is-visible {
+    display: flex;
+  }
+
+  #rus-trainer-tilda-widget .cr-hint-avatar {
+    flex: 0 0 32px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1.5px solid #9E1B24;
+  }
+
+  #rus-trainer-tilda-widget .cr-footnote {
+    margin-top: 0.9rem;
+    padding-top: 0.6rem;
+    border-top: 1px dashed #d4d0e6;
+    font-size: 0.78rem;
+    color: #52525b;
+    line-height: 1.5;
+  }
+
+  #rus-trainer-tilda-widget .cr-card-footer {
+    margin-top: 1.1rem;
+    padding-top: 0.8rem;
+    border-top: 1.5px solid #f3f0ff;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.65rem;
+  }
+
+  #rus-trainer-tilda-widget .cr-card-counter {
+    font-size: 0.84rem;
+    font-weight: bold;
+    color: #52525b;
+  }
+
+  /* Адаптив для смартфонов (< 760px) */
+  @media (max-width: 760px) {
+    #rus-trainer-tilda-widget {
+    position: relative;
+      padding: 0.7rem 3.5% 1.8rem 3.5%;
+    }
+    #rus-trainer-tilda-widget .cr-toolbar {
+      position: static;
+    }
+    #rus-trainer-tilda-widget .cr-welcome {
+      flex-direction: column;
+      text-align: center;
+      padding: 1.1rem 1rem;
+    }
+    #rus-trainer-tilda-widget .cr-input {
+      width: 145px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div id="rus-trainer-tilda-widget" class="cr-widget mode-write">
+
+  <!-- Приветственная шапка -->
+  <div class="cr-welcome">
+    <span class="cr-welcome-pin" aria-hidden="true"></span>
+    <img class="cr-fairy-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt="La tua insegnante">
+    <div class="cr-speech-bubble">
+      <div class="cr-bubble-top">
+        <span class="cr-brand-tag">CASA RUSSA A ROMA · LIVELLO B1</span>
+        <span class="cr-teacher-tag">LA TUA INSEGNANTE</span>
+      </div>
+      <p class="cr-speech-text">
+        Ciao! Oggi alleniamo la differenza tra <strong>другой</strong> e <strong>разный</strong>. Negli esercizi 01 e 02 completa gli spazi scegliendo tra <strong>Scrittura</strong> (tastiera) e <strong>Scelta multipla</strong> (menu a tendina): il controllo è istantaneo! Nell'esercizio 03 traduci le frasi in russo e poi premi <strong>Mostra modello</strong> per confrontare la tua traduzione con la soluzione. Alla fine potrai scaricare il tuo report in PDF!
+      </p>
+    </div>
+  </div>
+
+  <!-- Верхняя панель управления -->
+  <div class="cr-toolbar">
+    <div class="cr-toolbar-group">
+      <button type="button" class="cr-font-btn" data-action="font-dec" aria-label="Riduci carattere">A−</button>
+      <button type="button" class="cr-font-btn" data-action="font-inc" aria-label="Ingrandisci carattere">A+</button>
+      <div class="cr-mode-switch" role="group" aria-label="Modalità di svolgimento">
+        <button type="button" class="cr-mode-btn" data-mode="write">Scrittura</button>
+        <button type="button" class="cr-mode-btn" data-mode="select">Scelta multipla</button>
+      </div>
+      <span class="cr-stat-pill">Completati: <span data-stat="done">0</span> / <span data-stat="total">51</span></span>
+      <span class="cr-stat-pill cr-err-pill">Errori: <span data-stat="errors">0</span></span>
+    </div>
+
+  </div>
+
+  <div class="cr-glossary-hint-bar">Tocca qualsiasi parola russa nelle frasi per vedere la forma base e la traduzione in italiano.</div>
+
+  <!-- ЗАДАНИЕ 1 -->
+  <section class="cr-card" data-task="1">
+    <div class="cr-card-header">
+      <span class="cr-badge">01</span>
+      <h2 class="cr-task-title ru-text">ДРУГОЙ vs РАЗНЫЙ. Заполните пропуски.</h2>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_1">
+      <p class="cr-sentence ru-text"><span class="cr-num">1.</span>В чате курса пока ответило только два человека, а <span class="cr-gap-slot" data-slot-id="e1_1"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_1" data-answer="другие" data-hint="Si tratta degli «altri» studenti che restano: usiamo «другие»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_1" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button></span></span></span></span> ещё молчат.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_2">
+      <p class="cr-sentence ru-text"><span class="cr-num">2.</span>Этот йогурт просроченный, его надо выбросить, а все <span class="cr-gap-slot" data-slot-id="e1_2"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_2" data-answer="другие" data-hint="Contrapposizione tra questo yogurt e tutti gli «altri»: «другие»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_2" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button></span></span></span></span> можно спокойно съесть.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_3">
+      <p class="cr-sentence ru-text"><span class="cr-num">3.</span>Все люди <span class="cr-gap-slot" data-slot-id="e1_3"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_3" data-answer="разные" data-hint="«Tutte le persone sono diverse (tra loro)»: serve «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_3" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button></span></span></span></span>: кому-то больше нравится классическая музыка, а кто-то предпочитает тяжёлый рок.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_4">
+      <p class="cr-sentence ru-text"><span class="cr-num">4.</span>На сегодняшнем спектакле зрители были совершенно <span class="cr-gap-slot" data-slot-id="e1_4"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_4" data-answer="другие" data-hint="Oggi c'era un pubblico completamente «diverso / altro» rispetto a ieri: «другие»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_4" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button></span></span></span></span>. В тех местах, где вчера все смеялись, сегодня публика почти не реагировала. Зато в конце аплодировали дольше.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_5">
+      <p class="cr-sentence ru-text"><span class="cr-num">5.</span>Эти джинсы мне не нравятся, давай посмотрим <span class="cr-gap-slot" data-slot-id="e1_5"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_5" data-answer="другие" data-hint="Chiediamo di vedere «altri» modelli rispetto a questo: «другие»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_5" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button></span></span></span></span> модели.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_6">
+      <p class="cr-sentence ru-text"><span class="cr-num">6.</span>По-моему, это одна модель джинсов, просто цвета <span class="cr-gap-slot" data-slot-id="e1_6a"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_6a" data-answer="разные" data-hint="I colori sono diversi tra loro: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_6a" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button></span></span></span></span>. А мне кажется, что это <span class="cr-gap-slot" data-slot-id="e1_6b"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_6b" data-answer="разные" data-hint="Anche qui si intende che si tratta di modelli diversi l'uno dall'altro: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_6b" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button></span></span></span></span> модели.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_7">
+      <p class="cr-sentence ru-text"><span class="cr-num">7.</span>У меня очень <span class="cr-gap-slot" data-slot-id="e1_7"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_7" data-answer="разные" data-hint="I miei amici sono molto diversi l'uno dall'altro: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_7" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button></span></span></span></span> друзья: один вообще не любит говорить, другой болтает без остановки.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_8">
+      <p class="cr-sentence ru-text"><span class="cr-num">8.</span>Наши клиенты живут в <span class="cr-gap-slot" data-slot-id="e1_8"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_8" data-answer="разных" data-hint="«In diverse / varie città» (prepositivo plurale): «разных»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_8" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разных">разных</button><button type="button" class="cr-dd-option ru-text" data-value="других">других</button></span></span></span></span> городах: кто-то в Риме, кто-то в Неаполе, а кто-то даже в Берлине или в Дубае.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_9">
+      <p class="cr-sentence ru-text"><span class="cr-num">9.</span>Наша компания открылась только 3 месяца назад и находится в Волгограде, поэтому мы пока не работаем с клиентами из <span class="cr-gap-slot" data-slot-id="e1_9"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_9" data-answer="других" data-hint="«Da altre città» oltre a Volgograd (genitivo plurale): «других»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_9" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разных">разных</button><button type="button" class="cr-dd-option ru-text" data-value="других">других</button></span></span></span></span> городов.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_10">
+      <p class="cr-sentence ru-text"><span class="cr-num">10.</span>На наши спектакли приходят люди <span class="cr-gap-slot" data-slot-id="e1_10"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_10" data-answer="разного" data-hint="«Di età diverse / varie» (genitivo singolare maschile): «разного»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_10" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разного">разного</button><button type="button" class="cr-dd-option ru-text" data-value="другого">другого</button></span></span></span></span> возраста: школьники, студенты, молодые мамы с детьми, пенсионеры.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_11">
+      <p class="cr-sentence ru-text"><span class="cr-num">11.</span>Одни люди любят дарить подарки, а <span class="cr-gap-slot" data-slot-id="e1_11"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_11" data-answer="другие" data-hint="Coppia «одни... а другие...» (alcuni... altri...): «другие»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_11" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button></span></span></span></span> — нет.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_12">
+      <p class="cr-sentence ru-text"><span class="cr-num">12.</span>На этой улице есть <span class="cr-gap-slot" data-slot-id="e1_12"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_12" data-answer="разные" data-hint="«Ci sono vari / diversi tipi di caffè e bar»: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_12" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button></span></span></span></span> кафе и бары: тихие, шумные, дорогие, совсем дешёвые, с музыкой и без.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_13">
+      <p class="cr-sentence ru-text"><span class="cr-num">13.</span>Люди по-разному проводят отпуск: одни любят лежать на пляже, а <span class="cr-gap-slot" data-slot-id="e1_13"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_13" data-answer="другие" data-hint="Coppia «одни... а другие...» (alcuni... altri...): «другие»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_13" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button></span></span></span></span> предпочитают активный отдых.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_14">
+      <p class="cr-sentence ru-text"><span class="cr-num">14.</span>По характеру у Наташи в классе очень <span class="cr-gap-slot" data-slot-id="e1_14"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_14" data-answer="разные" data-hint="«Bambini molto diversi per carattere»: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_14" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button></span></span></span></span> дети: есть лидеры, есть тихие интроверты, есть «душа компании».</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_15">
+      <p class="cr-sentence ru-text"><span class="cr-num">15.</span>У нас очень широкий круг клиентов — мы работаем с партнёрами из <span class="cr-gap-slot" data-slot-id="e1_15"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_15" data-answer="разных" data-hint="«Da diversi / vari paesi» (genitivo plurale): «разных»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_15" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="других">других</button><button type="button" class="cr-dd-option ru-text" data-value="разных">разных</button></span></span></span></span> стран: из Италии, Польши, Японии, Марокко.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_16">
+      <p class="cr-sentence ru-text"><span class="cr-num">16.</span>Мы принимаем заказы не только из Москвы, но и из <span class="cr-gap-slot" data-slot-id="e1_16"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_16" data-answer="других" data-hint="«Non solo da Mosca, ma anche da altre città» (genitivo plurale): «других»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_16" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="других">других</button><button type="button" class="cr-dd-option ru-text" data-value="разных">разных</button></span></span></span></span> городов России.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_17">
+      <p class="cr-sentence ru-text"><span class="cr-num">17.</span>У меня были <span class="cr-gap-slot" data-slot-id="e1_17a"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_17a" data-answer="разные" data-hint="«Avevo vari hobby»: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_17a" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button></span></span></span></span> хобби в школьные годы, но я не очень любил читать, а вот в университете появились уже совсем <span class="cr-gap-slot" data-slot-id="e1_17b"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_17b" data-answer="другие" data-hint="«All'università sono comparsi interessi completamente altri / diversi da prima»: «другие»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_17b" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button></span></span></span></span> интересы, и теперь я без книг просто жить не могу.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_18">
+      <p class="cr-sentence ru-text"><span class="cr-num">18.</span>Есть покупатели, которые сначала внимательно читают информацию на упаковке¹, сравнивают <span class="cr-gap-slot" data-slot-id="e1_18a"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_18a" data-answer="разные" data-hint="«Confrontano diversi prodotti tra loro»: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_18a" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button></span></span></span></span> продукты и только потом покупают, а <span class="cr-gap-slot" data-slot-id="e1_18b"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_18b" data-answer="другие" data-hint="Contrapposizione tra un tipo di acquirenti e gli «altri»: «другие»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_18b" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button></span></span></span></span> берут первый товар, который видят, и даже срок годности не проверяют.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_19">
+      <p class="cr-sentence ru-text"><span class="cr-num">19.</span>В этом районе можно найти <span class="cr-gap-slot" data-slot-id="e1_19"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_19" data-answer="разные" data-hint="«Si possono trovare vari tipi di appartamenti»: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_19" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button></span></span></span></span> квартиры: маленькие студии, семейные трёшки², дорогие пентхаусы³.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_20">
+      <p class="cr-sentence ru-text"><span class="cr-num">20.</span>У нас очень <span class="cr-gap-slot" data-slot-id="e1_20"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_20" data-answer="разные" data-hint="«Le nostre mogli sono molto diverse tra loro»: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_20" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button></span></span></span></span> жёны: твоя любит дачу, а моя её терпеть не может.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_21">
+      <p class="cr-sentence ru-text"><span class="cr-num">21.</span>Максим завтра идёт с нами в кино? — Думаю, что нет. У него были <span class="cr-gap-slot" data-slot-id="e1_21"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_21" data-answer="другие" data-hint="«Aveva altri programmi per la serata»: «другие»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_21" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button></span></span></span></span> планы на вечер.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_22">
+      <p class="cr-sentence ru-text"><span class="cr-num">22.</span>Отдых на море и отдых в горах — это совершенно <span class="cr-gap-slot" data-slot-id="e1_22"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_22" data-answer="разные" data-hint="«Sono due cose completamente diverse l'una dall'altra»: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_22" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button></span></span></span></span> вещи.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_23">
+      <p class="cr-sentence ru-text"><span class="cr-num">23.</span>Хотел посмотреть ситуацию на рынке недвижимости в Москве, но сейчас всё нестабильно и все экономисты дают <span class="cr-gap-slot" data-slot-id="e1_23"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_23" data-answer="разные" data-hint="«Tutti gli economisti danno valutazioni diverse (uno dall'altro)»: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_23" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button></span></span></span></span> оценки.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e1_24">
+      <p class="cr-sentence ru-text"><span class="cr-num">24.</span>У нас с ним <span class="cr-gap-slot" data-slot-id="e1_24"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e1_24" data-answer="разные" data-hint="«Abbiamo punti di vista diversi tra noi»: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e1_24" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button></span></span></span></span> точки зрения на то, как лучше добираться до Москвы. Я предпочитаю лететь через Стамбул, а он через Ереван.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-footnote ru-text">
+      ¹ Упаковка — бумага или пластик, в неё заворачивают продукты для продажи и на ней пишут название, срок годности, состав и другую информацию о продукте.<br>
+      ² Однушка — квартира с одной комнатой, двушка — с двумя комнатами, трёшка — с тремя.<br>
+      ³ Пентхаус — большая квартира на последнем/последних этажах.
+    </div>
+
+    <div class="cr-card-footer">
+      <span class="cr-card-counter">Progresso: <span data-task-done="1">0</span> / 27</span>
+      <div class="cr-toolbar-group">
+        <button type="button" class="cr-btn-secondary" data-action="reset-task" data-target-task="1">Azzera</button>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ЗАДАНИЕ 2 -->
+  <section class="cr-card" data-task="2">
+    <div class="cr-card-header">
+      <span class="cr-badge">02</span>
+      <h2 class="cr-task-title ru-text">ДРУГОЙ vs РАЗНЫЙ. Заполните пропуски.</h2>
+    </div>
+
+    <div class="cr-item" data-item-id="e2_1">
+      <p class="cr-sentence ru-text"><span class="cr-num">1.</span>У моей сестры и у меня очень <span class="cr-gap-slot" data-slot-id="e2_1"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_1" data-answer="разные" data-hint="«Io e mia sorella abbiamo gusti diversi tra noi»: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_1" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button></span></span></span></span> вкусы в одежде: она любит всё яркое, а я предпочитаю спокойные цвета.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e2_2">
+      <p class="cr-sentence ru-text"><span class="cr-num">2.</span>Одни сотрудники всегда уходят с работы вовремя, а <span class="cr-gap-slot" data-slot-id="e2_2"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_2" data-answer="другие" data-hint="Coppia «одни... а другие...»: «другие»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_2" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button></span></span></span></span> регулярно сидят до позднего вечера.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e2_3">
+      <p class="cr-sentence ru-text"><span class="cr-num">3.</span>Эта ручка не пишет, у тебя нет <span class="cr-gap-slot" data-slot-id="e2_3"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_3" data-answer="другой" data-hint="«Non hai un'altra penna?» (genitivo singolare femminile dopo «нет»): «другой»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_3" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разной">разной</button><button type="button" class="cr-dd-option ru-text" data-value="другой">другой</button><button type="button" class="cr-dd-option ru-text" data-value="разный">разный</button></span></span></span></span>?</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e2_4">
+      <p class="cr-sentence ru-text"><span class="cr-num">4.</span>На этой улице днём играют <span class="cr-gap-slot" data-slot-id="e2_4"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_4" data-answer="разные" data-hint="«Suonano vari / diversi musicisti di strada»: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_4" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button></span></span></span></span> уличные музыканты: кто-то исполняет джаз, кто-то классику, кто-то рок.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e2_5">
+      <p class="cr-sentence ru-text"><span class="cr-num">5.</span>В детстве я занимался плаванием и футболом, а в университете у меня появились уже <span class="cr-gap-slot" data-slot-id="e2_5"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_5" data-answer="другие" data-hint="Interessi «nuovi / altri» rispetto a quelli dell'infanzia: «другие»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_5" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button></span></span></span></span> увлечения.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e2_6">
+      <p class="cr-sentence ru-text"><span class="cr-num">6.</span>Я пробовал <span class="cr-gap-slot" data-slot-id="e2_6"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_6" data-answer="разные" data-hint="«Ho provato varie / diverse app»: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_6" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button></span></span></span></span> приложения для изучения русского, но это мне нравится больше всего.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e2_7">
+      <p class="cr-sentence ru-text"><span class="cr-num">7.</span>У нас с братом совершенно <span class="cr-gap-slot" data-slot-id="e2_7"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_7" data-answer="разные" data-hint="«Io e mio fratello abbiamo piani completamente diversi tra noi»: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_7" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button></span></span></span></span> планы на будущее: он мечтает о доме в деревне, а я — о жизни в мегаполисе.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e2_8">
+      <p class="cr-sentence ru-text"><span class="cr-num">8.</span>В интернете можно найти <span class="cr-gap-slot" data-slot-id="e2_8a"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_8a" data-answer="разные" data-hint="«Si possono trovare diverse opinioni»: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_8a" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button></span></span></span></span> мнения об этом фильме: одни зрители его ругают, <span class="cr-gap-slot" data-slot-id="e2_8b"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_8b" data-answer="другие" data-hint="Coppia «одни... другие...»: «другие»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_8b" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button></span></span></span></span> хвалят.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e2_9">
+      <p class="cr-sentence ru-text"><span class="cr-num">9.</span>Наш тренер даёт нам на тренировках <span class="cr-gap-slot" data-slot-id="e2_9"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_9" data-answer="разные" data-hint="«Ci dà vari / diversi esercizi»: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_9" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button></span></span></span></span> задания: то бег, то растяжка, то упражнения с мячом.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e2_10">
+      <p class="cr-sentence ru-text"><span class="cr-num">10.</span>Вчера мы ужинали в этом ресторане, поэтому сегодня я хочу пойти в <span class="cr-gap-slot" data-slot-id="e2_10"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_10" data-answer="другой" data-hint="«Voglio andare in un altro ristorante» (accusativo maschile inanimato): «другой»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_10" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разный">разный</button><button type="button" class="cr-dd-option ru-text" data-value="разной">разной</button><button type="button" class="cr-dd-option ru-text" data-value="другой">другой</button></span></span></span></span>.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e2_11">
+      <p class="cr-sentence ru-text"><span class="cr-num">11.</span>Этот сериал мне надоел, давай посмотрим какой-нибудь <span class="cr-gap-slot" data-slot-id="e2_11"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_11" data-answer="другой" data-hint="«Guardiamo un altro film» (accusativo maschile inanimato): «другой»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_11" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разной">разной</button><button type="button" class="cr-dd-option ru-text" data-value="другой">другой</button><button type="button" class="cr-dd-option ru-text" data-value="разный">разный</button></span></span></span></span> фильм.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e2_12">
+      <p class="cr-sentence ru-text"><span class="cr-num">12.</span>В нашем отделе работают <span class="cr-gap-slot" data-slot-id="e2_12"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_12" data-answer="разные" data-hint="«Lavorano persone diverse per carattere»: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_12" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button></span></span></span></span> по характеру люди: есть перфекционисты, есть вечные оптимисты, есть тихие трудоголики.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e2_13">
+      <p class="cr-sentence ru-text"><span class="cr-num">13.</span>Мы обычно встречаемся в этом кафе, но в эту пятницу я хочу выбрать <span class="cr-gap-slot" data-slot-id="e2_13"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_13" data-answer="другое" data-hint="«Voglio scegliere un altro posto» (место — neutro): «другое»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_13" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="другое">другое</button><button type="button" class="cr-dd-option ru-text" data-value="разное">разное</button></span></span></span></span> место, где потише.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e2_14">
+      <p class="cr-sentence ru-text"><span class="cr-num">14.</span>На курсе учатся студенты <span class="cr-gap-slot" data-slot-id="e2_14"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_14" data-answer="разных" data-hint="«Di diverse età e professioni» (genitivo plurale): «разных»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_14" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="других">других</button><button type="button" class="cr-dd-option ru-text" data-value="разных">разных</button></span></span></span></span> возрастов и профессий, поэтому на занятиях всегда интересные дискуссии.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e2_15">
+      <p class="cr-sentence ru-text"><span class="cr-num">15.</span>У нас в семье у всех <span class="cr-gap-slot" data-slot-id="e2_15"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_15" data-answer="разные" data-hint="«In famiglia abbiamo tutti gusti diversi»: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_15" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button></span></span></span></span> вкусы в еде: папа обожает мясо, маме нравятся только овощи, а я люблю сладкое.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e2_16">
+      <p class="cr-sentence ru-text"><span class="cr-num">16.</span>Это платье красивое, но я бы хотела примерить что-нибудь <span class="cr-gap-slot" data-slot-id="e2_16"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_16" data-answer="другого" data-hint="«Di un altro taglio / modello» (genitivo maschile): «другого»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_16" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разного">разного</button><button type="button" class="cr-dd-option ru-text" data-value="другого">другого</button></span></span></span></span> фасона.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e2_17">
+      <p class="cr-sentence ru-text"><span class="cr-num">17.</span>В <span class="cr-gap-slot" data-slot-id="e2_17a"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_17a" data-answer="разных" data-hint="«In diversi / vari paesi» (prepositivo plurale): «разных»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_17a" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разных">разных</button><button type="button" class="cr-dd-option ru-text" data-value="других">других</button></span></span></span></span> странах люди по-разному празднуют Новый год: в России едят «Оливье» и мандарины, а в <span class="cr-gap-slot" data-slot-id="e2_17b"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_17b" data-answer="других" data-hint="«E negli altri paesi» (prepositivo plurale): «других»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_17b" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="разных">разных</button><button type="button" class="cr-dd-option ru-text" data-value="других">других</button></span></span></span></span> странах свои традиции.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e2_18">
+      <p class="cr-sentence ru-text"><span class="cr-num">18.</span>Вчера мы обсуждали один проект, а сегодня у начальника уже <span class="cr-gap-slot" data-slot-id="e2_18"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_18" data-answer="другая" data-hint="«Oggi il capo ha già un'altra idea» (идея — femminile): «другая»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_18" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="другая">другая</button><button type="button" class="cr-dd-option ru-text" data-value="разная">разная</button></span></span></span></span> идея.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-item" data-item-id="e2_19">
+      <p class="cr-sentence ru-text"><span class="cr-num">19.</span>Я пробовал <span class="cr-gap-slot" data-slot-id="e2_19"><span class="cr-write-wrap"><input type="text" class="cr-input ru-text" data-gap-id="e2_19" data-answer="разные" data-hint="«Ho provato vari / diversi sport»: «разные»."></span><span class="cr-select-wrap"><span class="cr-dropdown"><button type="button" class="cr-dd-trigger ru-text" data-dd-for="e2_19" aria-label="Выбрать вариант"></button><span class="cr-dd-menu ru-text"><button type="button" class="cr-dd-option ru-text" data-value="другие">другие</button><button type="button" class="cr-dd-option ru-text" data-value="разные">разные</button></span></span></span></span> виды спорта, но больше всего мне нравится теннис.</p>
+      <div class="cr-hint-box"><img class="cr-hint-avatar" src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt=""><span class="cr-hint-text"></span></div>
+    </div>
+
+    <div class="cr-card-footer">
+      <span class="cr-card-counter">Progresso: <span data-task-done="2">0</span> / 24</span>
+      <div class="cr-toolbar-group">
+        <button type="button" class="cr-btn-secondary" data-action="reset-task" data-target-task="2">Azzera</button>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ЗАДАНИЕ 3 -->
+  <section class="cr-card" data-task="3">
+    <div class="cr-card-header">
+      <span class="cr-badge">03</span>
+      <h2 class="cr-task-title ru-text">ДРУГИЕ vs РАЗНЫЕ. Переведите на русский.</h2>
+    </div>
+
+    <div class="cr-item" data-trans-id="tr_1">
+      <p class="cr-it-phrase">1. Vorrei provare un approccio diverso a questo problema.</p>
+      <textarea class="cr-textarea ru-text" data-trans-input="tr_1" placeholder="Scrivi qui la tua traduzione in russo..."></textarea>
+      <div class="cr-trans-actions">
+        <button type="button" class="cr-btn-secondary" data-action="toggle-model" data-target="tr_1">Mostra modello</button>
+      </div>
+      <div class="cr-model-box ru-text" data-model-box="tr_1">
+        <span class="cr-model-label">Traduzione modello</span>
+        Я бы хотел попробовать решить эту проблему <strong>другим</strong> способом / образом.
+      </div>
+    </div>
+
+    <div class="cr-item" data-trans-id="tr_2">
+      <p class="cr-it-phrase">2. In contesti diversi, la stessa parola può avere significati diversi.</p>
+      <textarea class="cr-textarea ru-text" data-trans-input="tr_2" placeholder="Scrivi qui la tua traduzione in russo..."></textarea>
+      <div class="cr-trans-actions">
+        <button type="button" class="cr-btn-secondary" data-action="toggle-model" data-target="tr_2">Mostra modello</button>
+      </div>
+      <div class="cr-model-box ru-text" data-model-box="tr_2">
+        <span class="cr-model-label">Traduzione modello</span>
+        В <strong>разных</strong> ситуациях / контекстах у одного слова могут быть <strong>разные</strong> значения.
+      </div>
+    </div>
+
+    <div class="cr-item" data-trans-id="tr_3">
+      <p class="cr-it-phrase">3. In un momento diverso della mia vita avrei fatto una scelta diversa.</p>
+      <textarea class="cr-textarea ru-text" data-trans-input="tr_3" placeholder="Scrivi qui la tua traduzione in russo..."></textarea>
+      <div class="cr-trans-actions">
+        <button type="button" class="cr-btn-secondary" data-action="toggle-model" data-target="tr_3">Mostra modello</button>
+      </div>
+      <div class="cr-model-box ru-text" data-model-box="tr_3">
+        <span class="cr-model-label">Traduzione modello</span>
+        В <strong>другой</strong> момент жизни я бы принял <strong>другое</strong> решение.
+      </div>
+    </div>
+
+    <div class="cr-item" data-trans-id="tr_4">
+      <p class="cr-it-phrase">4. Per motivi diversi alcuni colleghi non sono venuti alla riunione.</p>
+      <textarea class="cr-textarea ru-text" data-trans-input="tr_4" placeholder="Scrivi qui la tua traduzione in russo..."></textarea>
+      <div class="cr-trans-actions">
+        <button type="button" class="cr-btn-secondary" data-action="toggle-model" data-target="tr_4">Mostra modello</button>
+      </div>
+      <div class="cr-model-box ru-text" data-model-box="tr_4">
+        <span class="cr-model-label">Traduzione modello</span>
+        По <strong>разным</strong> причинам некоторые коллеги не пришли на собрание.
+      </div>
+    </div>
+
+    <div class="cr-item" data-trans-id="tr_5">
+      <p class="cr-it-phrase">5. In paesi diversi il Natale si festeggia in modi molto diversi.</p>
+      <textarea class="cr-textarea ru-text" data-trans-input="tr_5" placeholder="Scrivi qui la tua traduzione in russo..."></textarea>
+      <div class="cr-trans-actions">
+        <button type="button" class="cr-btn-secondary" data-action="toggle-model" data-target="tr_5">Mostra modello</button>
+      </div>
+      <div class="cr-model-box ru-text" data-model-box="tr_5">
+        <span class="cr-model-label">Traduzione modello</span>
+        В <strong>разных</strong> странах Рождество отмечают очень <strong>по-разному</strong>.
+      </div>
+    </div>
+
+    <div class="cr-item" data-trans-id="tr_6">
+      <p class="cr-it-phrase">6. In situazione diversa quella stessa decisione avrebbe potuto avere conseguenze molto diverse.</p>
+      <textarea class="cr-textarea ru-text" data-trans-input="tr_6" placeholder="Scrivi qui la tua traduzione in russo..."></textarea>
+      <div class="cr-trans-actions">
+        <button type="button" class="cr-btn-secondary" data-action="toggle-model" data-target="tr_6">Mostra modello</button>
+      </div>
+      <div class="cr-model-box ru-text" data-model-box="tr_6">
+        <span class="cr-model-label">Traduzione modello</span>
+        В <strong>другой</strong> ситуации / При <strong>других</strong> обстоятельствах это же решение (то же решение) могло бы иметь совершенно <strong>другие</strong> последствия.
+      </div>
+    </div>
+
+    <div class="cr-item" data-trans-id="tr_7">
+      <p class="cr-it-phrase">7. Ieri abbiamo cenato in questo ristorante, quindi oggi voglio andare in un altro.</p>
+      <textarea class="cr-textarea ru-text" data-trans-input="tr_7" placeholder="Scrivi qui la tua traduzione in russo..."></textarea>
+      <div class="cr-trans-actions">
+        <button type="button" class="cr-btn-secondary" data-action="toggle-model" data-target="tr_7">Mostra modello</button>
+      </div>
+      <div class="cr-model-box ru-text" data-model-box="tr_7">
+        <span class="cr-model-label">Traduzione modello</span>
+        Вчера мы ужинали в этом ресторане, поэтому сегодня я хочу пойти в <strong>другой</strong>.
+      </div>
+    </div>
+
+    <div class="cr-item" data-trans-id="tr_8">
+      <p class="cr-it-phrase">8. Questa serie mi ha stancato, guardiamo qualche altro film.</p>
+      <textarea class="cr-textarea ru-text" data-trans-input="tr_8" placeholder="Scrivi qui la tua traduzione in russo..."></textarea>
+      <div class="cr-trans-actions">
+        <button type="button" class="cr-btn-secondary" data-action="toggle-model" data-target="tr_8">Mostra modello</button>
+      </div>
+      <div class="cr-model-box ru-text" data-model-box="tr_8">
+        <span class="cr-model-label">Traduzione modello</span>
+        Этот сериал мне надоел, давай посмотрим какой-нибудь <strong>другой</strong> фильм.
+      </div>
+    </div>
+
+    <div class="cr-item" data-trans-id="tr_9">
+      <p class="cr-it-phrase">9. Nel nostro reparto lavorano persone con caratteri diversi: ci sono perfezionisti, eterni ottimisti e silenziosi stacanovisti.</p>
+      <textarea class="cr-textarea ru-text" data-trans-input="tr_9" placeholder="Scrivi qui la tua traduzione in russo..."></textarea>
+      <div class="cr-trans-actions">
+        <button type="button" class="cr-btn-secondary" data-action="toggle-model" data-target="tr_9">Mostra modello</button>
+      </div>
+      <div class="cr-model-box ru-text" data-model-box="tr_9">
+        <span class="cr-model-label">Traduzione modello</span>
+        В нашем отделе работают <strong>разные</strong> по характеру люди: есть перфекционисты, есть вечные оптимисты, есть тихие трудоголики.
+      </div>
+    </div>
+
+    <div class="cr-item" data-trans-id="tr_10">
+      <p class="cr-it-phrase">10. Al corso studiano studenti di età e professioni diverse, quindi durante le lezioni ci sono sempre discussioni interessanti.</p>
+      <textarea class="cr-textarea ru-text" data-trans-input="tr_10" placeholder="Scrivi qui la tua traduzione in russo..."></textarea>
+      <div class="cr-trans-actions">
+        <button type="button" class="cr-btn-secondary" data-action="toggle-model" data-target="tr_10">Mostra modello</button>
+      </div>
+      <div class="cr-model-box ru-text" data-model-box="tr_10">
+        <span class="cr-model-label">Traduzione modello</span>
+        На курсе учатся студенты <strong>разных</strong> возрастов и профессий, поэтому на занятиях всегда интересные дискуссии.
+      </div>
+    </div>
+
+    <div class="cr-item" data-trans-id="tr_11">
+      <p class="cr-it-phrase">11. Nella nostra famiglia abbiamo tutti gusti diversi in fatto di cibo: papà adora la carne, a mamma piacciono solo le verdure, e io amo i dolci.</p>
+      <textarea class="cr-textarea ru-text" data-trans-input="tr_11" placeholder="Scrivi qui la tua traduzione in russo..."></textarea>
+      <div class="cr-trans-actions">
+        <button type="button" class="cr-btn-secondary" data-action="toggle-model" data-target="tr_11">Mostra modello</button>
+      </div>
+      <div class="cr-model-box ru-text" data-model-box="tr_11">
+        <span class="cr-model-label">Traduzione modello</span>
+        У нас в семье у всех <strong>разные</strong> вкусы в еде: папа обожает мясо, маме нравятся только овощи, а я люблю сладкое.
+      </div>
+    </div>
+
+    <div class="cr-card-footer">
+      <span class="cr-card-counter">Traduzioni (autoverifica): 11 frasi</span>
+      <div class="cr-toolbar-group">
+        <button type="button" class="cr-btn-secondary" data-action="reset-task" data-target-task="3">Azzera</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Нижняя итоговая панель -->
+  <div class="cr-bottom-bar">
+    <div class="cr-toolbar-group">
+      <span class="cr-stat-pill">Completati: <span data-stat="done">0</span> / <span data-stat="total">51</span></span>
+      <span class="cr-stat-pill cr-err-pill">Errori: <span data-stat="errors">0</span></span>
+    </div>
+    <div class="cr-toolbar-group">
+      <button type="button" class="cr-btn-report" data-action="download-report">Scarica report</button>
+    </div>
+  </div>
+
+  <!-- Всплывающее окошко перевода слова по клику -->
+  <div class="cr-gloss-popover" data-gloss-popover role="tooltip">
+    <span class="cr-gloss-lemma"></span>
+    <span class="cr-gloss-trans"></span>
+  </div>
+</div>
+
+<!-- Библиотека jsPDF для генерации PDF-отчёта -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+(function() {
+  function normalizeText(str) {
+    return (str || "")
+      .toLowerCase()
+      .replace(/ё/g, "е")
+      .replace(/[«»"“”'.,!?;:]/g, "")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function initWidget(root) {
+    if (!root || root.dataset.crReady === "1") return;
+    root.dataset.crReady = "1";
+
+    var currentFontSize = 20;
+    try {
+      var savedSize = parseInt(localStorage.getItem("cr_b1_drugie_raznye_fontsize"), 10);
+      if (savedSize >= 14 && savedSize <= 36) {
+        currentFontSize = savedSize;
+        document.documentElement.style.fontSize = currentFontSize + "px";
+      }
+    } catch (err) {}
+
+    function setFontSize(newSize) {
+      if (newSize < 14) newSize = 14;
+      if (newSize > 36) newSize = 36;
+      currentFontSize = newSize;
+      document.documentElement.style.fontSize = currentFontSize + "px";
+      try {
+        localStorage.setItem("cr_b1_drugie_raznye_fontsize", String(currentFontSize));
+      } catch (err) {}
+    }
+
+    var state = {
+      items: {},
+      errorsCount: 0
+    };
+
+    var totalGaps = root.querySelectorAll(".cr-input").length;
+    root.querySelectorAll('[data-stat="total"]').forEach(function(el) {
+      el.textContent = String(totalGaps);
+    });
+
+    function updateCounters() {
+      var doneTotal = 0;
+      var doneT1 = 0;
+      var doneT2 = 0;
+
+      Object.keys(state.items).forEach(function(id) {
+        if (state.items[id] && state.items[id].status === "correct") {
+          doneTotal++;
+          if (id.indexOf("e1_") === 0) doneT1++;
+          else if (id.indexOf("e2_") === 0) doneT2++;
+        }
+      });
+
+      root.querySelectorAll('[data-stat="done"]').forEach(function(el) {
+        el.textContent = String(doneTotal);
+      });
+      root.querySelectorAll('[data-stat="errors"]').forEach(function(el) {
+        el.textContent = String(state.errorsCount);
+      });
+
+      var elT1 = root.querySelector('[data-task-done="1"]');
+      var elT2 = root.querySelector('[data-task-done="2"]');
+      if (elT1) elT1.textContent = String(doneT1);
+      if (elT2) elT2.textContent = String(doneT2);
+    }
+
+    function evaluateInput(inputEl, countNewError) {
+      var id = inputEl.getAttribute("data-gap-id");
+      var rawVal = inputEl.value || "";
+      var normVal = normalizeText(rawVal);
+      var item = inputEl.closest(".cr-item");
+      var hintBox = item ? item.querySelector(".cr-hint-box") : null;
+      var hintSpan = item ? item.querySelector(".cr-hint-text") : null;
+
+      if (!normVal) {
+        inputEl.classList.remove("is-correct", "is-wrong");
+        delete state.items[id];
+        if (item && !item.querySelector(".cr-input.is-wrong") && hintBox) {
+          hintBox.classList.remove("is-visible");
+        }
+        return;
+      }
+
+      var expected = normalizeText(inputEl.getAttribute("data-answer"));
+      var isOk = normVal === expected;
+
+      inputEl.classList.remove("is-correct", "is-wrong");
+      if (isOk) {
+        inputEl.classList.add("is-correct");
+        state.items[id] = { status: "correct", value: rawVal.trim() };
+        if (item && !item.querySelector(".cr-input.is-wrong") && hintBox) {
+          hintBox.classList.remove("is-visible");
+        }
+      } else {
+        inputEl.classList.add("is-wrong");
+        if (hintBox && hintSpan) {
+          hintSpan.textContent = inputEl.getAttribute("data-hint") || "";
+          hintBox.classList.add("is-visible");
+        }
+        var prev = state.items[id];
+        if (countNewError && (!prev || prev.status !== "wrong" || prev.value !== rawVal.trim())) {
+          state.errorsCount++;
+        }
+        state.items[id] = { status: "wrong", value: rawVal.trim() };
+      }
+    }
+
+    function checkTask(taskNum) {
+      var section = root.querySelector('[data-task="' + taskNum + '"]');
+      if (!section) return;
+      section.querySelectorAll(".cr-input").forEach(function(inp) {
+        evaluateInput(inp, true);
+      });
+      updateCounters();
+    }
+
+    function resetTask(taskNum) {
+      var section = root.querySelector('[data-task="' + taskNum + '"]');
+      if (!section) return;
+
+      section.querySelectorAll(".cr-input").forEach(function(inp) {
+        var id = inp.getAttribute("data-gap-id");
+        delete state.items[id];
+        inp.value = "";
+        inp.classList.remove("is-correct", "is-wrong");
+        var trig = section.querySelector('[data-dd-for="' + id + '"]');
+        if (trig) { trig.textContent = ""; trig.classList.remove("is-correct", "is-wrong"); if (trig.nextElementSibling) shuffleChildren(trig.nextElementSibling); }
+      });
+      section.querySelectorAll(".cr-hint-box").forEach(function(hb) {
+        hb.classList.remove("is-visible");
+      });
+      section.querySelectorAll(".cr-textarea").forEach(function(ta) {
+        ta.value = "";
+      });
+      section.querySelectorAll(".cr-model-box").forEach(function(mb) {
+        mb.classList.remove("is-visible");
+      });
+      section.querySelectorAll('[data-action="toggle-model"]').forEach(function(btn) {
+        btn.textContent = "Mostra modello";
+      });
+      updateCounters();
+    }
+
+    function resetAll() {
+      state.items = {};
+      state.errorsCount = 0;
+      resetTask("1");
+      resetTask("2");
+      resetTask("3");
+      updateCounters();
+    }
+
+    function escapeHtml(text) {
+      return (text || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+    }
+
+    function downloadReportPdf() {
+      var doneTotal = 0;
+      Object.keys(state.items).forEach(function(id) {
+        if (state.items[id] && state.items[id].status === "correct") doneTotal++;
+      });
+
+      // Создаём аккуратное окно печати/сохранения в PDF с поддержкой кириллицы
+      var win = window.open("", "_blank", "width=850,height=900");
+      if (!win) {
+        alert("Per scaricare il report in PDF, consenti le finestre popup nel browser.");
+        return;
+      }
+
+      var e1Rows = [];
+      root.querySelectorAll('[data-task="1"] .cr-input').forEach(function(inp) {
+        var id = inp.getAttribute("data-gap-id");
+        var ans = inp.getAttribute("data-answer");
+        var val = inp.value.trim() || "—";
+        var st = state.items[id] ? state.items[id].status : "empty";
+        var color = st === "correct" ? "#15803d" : (st === "wrong" ? "#9E1B24" : "#52525b");
+        e1Rows.push("<tr><td>" + id.replace("e1_", "") + "</td><td style='color:" + color + ";font-weight:bold;'>" + escapeHtml(val) + "</td><td>" + escapeHtml(ans) + "</td></tr>");
+      });
+
+      var e2Rows = [];
+      root.querySelectorAll('[data-task="2"] .cr-input').forEach(function(inp) {
+        var id = inp.getAttribute("data-gap-id");
+        var ans = inp.getAttribute("data-answer");
+        var val = inp.value.trim() || "—";
+        var st = state.items[id] ? state.items[id].status : "empty";
+        var color = st === "correct" ? "#15803d" : (st === "wrong" ? "#9E1B24" : "#52525b");
+        e2Rows.push("<tr><td>" + id.replace("e2_", "") + "</td><td style='color:" + color + ";font-weight:bold;'>" + escapeHtml(val) + "</td><td>" + escapeHtml(ans) + "</td></tr>");
+      });
+
+      var e3Rows = [];
+      root.querySelectorAll('[data-task="3"] .cr-item').forEach(function(item) {
+        var phrase = item.querySelector(".cr-it-phrase").textContent;
+        var val = item.querySelector(".cr-textarea").value.trim() || "—";
+        e3Rows.push("<div style='margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid #e4e1f0;'><strong>" + escapeHtml(phrase) + "</strong><br><em>Risposta studente:</em> " + escapeHtml(val) + "</div>");
+      });
+
+      var html = "<!DOCTYPE html><html lang='it'><head><meta charset='UTF-8'><title>Report_B1_Drugie_Raznye</title>" +
+        "<style>" +
+        "body{font-family:Georgia,serif;color:#18181b;padding:28px;line-height:1.45;}" +
+        "h1{color:#26008C;font-size:20px;margin:0 0 6px 0;border-bottom:3px solid #26008C;padding-bottom:8px;}" +
+        "h2{color:#26008C;font-size:15px;margin:18px 0 8px 0;}" +
+        ".meta{background:#fdf8ea;border:1px solid #C59B27;padding:10px 14px;border-radius:8px;margin-bottom:16px;font-size:13px;}" +
+        "table{width:100%;border-collapse:collapse;font-size:12px;margin-bottom:10px;}" +
+        "th{background:#26008C;color:#fff;padding:6px 8px;text-align:left;}" +
+        "td{border:1px solid #dcd8ec;padding:5px 8px;}" +
+        "@media print { .no-print { display:none; } }" +
+        "</style></head><body>" +
+        "<div class='no-print' style='margin-bottom:16px;text-align:right;'><button onclick='window.print()' style='background:#26008C;color:#fff;border:none;padding:8px 16px;border-radius:6px;cursor:pointer;font-weight:bold;'>Salva come PDF / Stampa</button></div>" +
+        "<h1>CASA RUSSA A ROMA · LIVELLO B1</h1>" +
+        "<div class='meta'><strong>Tema:</strong> Другие vs Разные<br><strong>Completati (Es. 01–02):</strong> " + doneTotal + " / " + totalGaps + "<br><strong>Errori registrati:</strong> " + state.errorsCount + "</div>" +
+        "<h2>Esercizio 01 (Другие vs Разные)</h2><table><thead><tr><th>№</th><th>Risposta studente</th><th>Soluzione</th></tr></thead><tbody>" + e1Rows.join("") + "</tbody></table>" +
+        "<h2>Esercizio 02 (Другие vs Разные)</h2><table><thead><tr><th>№</th><th>Risposta studente</th><th>Soluzione</th></tr></thead><tbody>" + e2Rows.join("") + "</tbody></table>" +
+        "<h2>Esercizio 03 (Traduzioni)</h2>" + e3Rows.join("") +
+        "<script>window.onload=function(){setTimeout(function(){window.print();},300);};<\/script></body></html>";
+
+      win.document.open();
+      win.document.write(html);
+      win.document.close();
+    }
+
+    // Поля ввода
+    root.querySelectorAll(".cr-input").forEach(function(inp) {
+      inp.addEventListener("blur", function() {
+        evaluateInput(inp, true);
+        updateCounters();
+      });
+      inp.addEventListener("keydown", function(e) {
+        if (e.key === "Enter") {
+          e.preventDefault();
+          evaluateInput(inp, true);
+          updateCounters();
+        }
+      });
+    });
+
+    // Кнопки управления
+    root.querySelectorAll("[data-action]").forEach(function(btn) {
+      btn.addEventListener("click", function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var action = btn.getAttribute("data-action");
+        if (action === "font-dec") setFontSize(currentFontSize - 2);
+        else if (action === "font-inc") setFontSize(currentFontSize + 2);
+        else if (action === "reset-all") resetAll();
+        else if (action === "reset-task") resetTask(btn.getAttribute("data-target-task"));
+        else if (action === "check-task") checkTask(btn.getAttribute("data-target-task"));
+        else if (action === "download-report") downloadReportPdf();
+        else if (action === "toggle-model") {
+          var targetId = btn.getAttribute("data-target");
+          var box = root.querySelector('[data-model-box="' + targetId + '"]');
+          if (box) {
+            var isOpen = box.classList.toggle("is-visible");
+            btn.textContent = isOpen ? "Nascondi modello" : "Mostra modello";
+          }
+        }
+      });
+    });
+
+
+    function shuffleChildren(container) {
+      if (!container) return;
+      var items = Array.prototype.slice.call(container.children);
+      for (var i = items.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var tmp = items[i];
+        items[i] = items[j];
+        items[j] = tmp;
+      }
+      items.forEach(function(el) { container.appendChild(el); });
+    }
+
+    function closeAllMenus() {
+      root.querySelectorAll(".cr-dd-menu").forEach(function(m) {
+        m.style.display = "none";
+      });
+    }
+
+    function setMode(newMode) {
+      if (newMode !== "write" && newMode !== "select") return;
+      closeAllMenus();
+      root.classList.remove("mode-write", "mode-select");
+      root.classList.add("mode-" + newMode);
+      // Синхронизируем значения между полями ввода и выпадающими списками
+      root.querySelectorAll(".cr-input").forEach(function(inp) {
+        var id = inp.getAttribute("data-gap-id");
+        var trig = root.querySelector('[data-dd-for="' + id + '"]');
+        var currentVal = state.items[id] ? state.items[id].value : inp.value;
+        inp.value = currentVal;
+        if (trig) {
+          trig.textContent = currentVal;
+          trig.classList.toggle("is-correct", inp.classList.contains("is-correct"));
+          trig.classList.toggle("is-wrong", inp.classList.contains("is-wrong"));
+        }
+      });
+    }
+
+    root.querySelectorAll(".cr-mode-btn").forEach(function(mBtn) {
+      mBtn.addEventListener("click", function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        setMode(mBtn.getAttribute("data-mode"));
+      });
+    });
+
+    root.querySelectorAll(".cr-dd-trigger").forEach(function(trig) {
+      var menu = trig.nextElementSibling;
+      if (menu) shuffleChildren(menu);
+      trig.addEventListener("click", function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var isOpen = menu && menu.style.display === "block";
+        closeAllMenus();
+        if (menu && !isOpen) {
+          menu.style.display = "block";
+        }
+      });
+    });
+
+    root.querySelectorAll(".cr-dd-option").forEach(function(opt) {
+      opt.addEventListener("click", function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var val = opt.getAttribute("data-value");
+        var dd = opt.closest(".cr-dropdown");
+        var trig = dd ? dd.querySelector(".cr-dd-trigger") : null;
+        var gid = trig ? trig.getAttribute("data-dd-for") : null;
+        var inp = gid ? root.querySelector('.cr-input[data-gap-id="' + gid + '"]') : null;
+        closeAllMenus();
+        if (trig) trig.textContent = val;
+        if (inp) {
+          inp.value = val;
+          setTimeout(function() {
+            evaluateInput(inp, true);
+            if (trig) {
+              trig.classList.toggle("is-correct", inp.classList.contains("is-correct"));
+              trig.classList.toggle("is-wrong", inp.classList.contains("is-wrong"));
+            }
+            updateCounters();
+          }, 0);
+        }
+      });
+    });
+
+
+    var CR_DICT = {"а": ["а", "e, ma (contrasto)"], "активный": ["активный", "attivo"], "аплодировали": ["аплодировать (нсв)", "applaudire"], "бары": ["бар", "bar"], "бег": ["бег", "corsa"], "без": ["без", "senza"], "берлине": ["Берлин", "Berlino"], "берут": ["брать (нсв)", "prendere"], "болтает": ["болтать (нсв)", "chiacchierare"], "большая": ["большой", "grande"], "больше": ["больше", "più, di più"], "братом": ["брат", "fratello"], "будущее": ["будущее", "futuro"], "бумага": ["бумага", "carta"], "бы": ["бы", "particella del condizionale"], "были": ["быть (нсв)", "essere"], "быть": ["быть (нсв)", "essere"], "в": ["в", "in, a"], "вечер": ["вечер", "sera"], "вечера": ["вечер", "sera"], "вечные": ["вечный", "eterno"], "вещи": ["вещь (f.)", "cosa"], "виды": ["вид", "tipo, genere"], "видят": ["видеть (нсв)", "vedere"], "вкусы": ["вкус", "gusto"], "внимательно": ["внимательно", "attentamente"], "вовремя": ["вовремя", "in tempo, puntualmente"], "возраста": ["возраст", "età"], "возрастов": ["возраст", "età"], "волгограде": ["Волгоград", "Volgograd"], "вообще": ["вообще", "affatto, in generale"], "вот": ["вот", "ecco, mentre"], "все": ["весь (все)", "tutti"], "всегда": ["всегда", "sempre"], "всего": ["весь (больше всего)", "di tutto (soprattutto)"], "всех": ["весь (все)", "tutti"], "встречаемся": ["встречаться (нсв)", "incontrarsi"], "всё": ["всё", "tutto"], "вчера": ["вчера", "ieri"], "выбрать": ["выбрать (св)", "scegliere"], "выбросить": ["выбросить (св)", "buttare via"], "где": ["где", "dove"], "говорить": ["говорить (нсв)", "parlare"], "год": ["год", "anno"], "годности": ["срок годности", "data di scadenza"], "годы": ["год", "anno"], "горах": ["гора (в горах)", "montagna (in montagna)"], "городах": ["город", "città"], "городов": ["город", "città"], "давай": ["давай", "dai, forza (imperativo esortativo)"], "даже": ["даже", "persino, anche"], "дарить": ["дарить (нсв)", "regalare"], "дачу": ["дача", "casa di campagna (dacia)"], "дают": ["давать (нсв)", "dare"], "даёт": ["давать (нсв)", "dare"], "два": ["два", "due"], "двумя": ["два", "due"], "двушка": ["двушка (разг.)", "bilocale"], "деревне": ["деревня", "campagna, villaggio"], "дети": ["ребёнок (мн. дети)", "bambino (bambini)"], "детстве": ["детство", "infanzia"], "детьми": ["ребёнок (мн. дети)", "bambino (bambini)"], "дешёвые": ["дешёвый", "economico, a buon mercato"], "джаз": ["джаз", "jazz"], "джинсов": ["джинсы", "jeans"], "джинсы": ["джинсы", "jeans"], "дискуссии": ["дискуссия", "discussione"], "для": ["для", "per"], "днём": ["день (днём)", "giorno (di giorno)"], "до": ["до", "fino a"], "добираться": ["добираться (нсв)", "arrivare, raggiungere"], "дольше": ["долго (сравн. дольше)", "più a lungo"], "доме": ["дом", "casa"], "дорогие": ["дорогой", "costoso, caro"], "другая": ["другой", "altro, diverso (da un altro)"], "другие": ["другой", "altri, diversi"], "другим": ["другой", "altro, diverso"], "других": ["другой", "altri, diversi"], "другого": ["другой", "altro, diverso"], "другое": ["другой", "altro, diverso"], "другой": ["другой", "altro, diverso"], "другую": ["другой", "altra, diversa"], "друзья": ["друг (мн. друзья)", "amico (amici)"], "дубае": ["Дубай", "Dubai"], "думаю": ["думать (нсв)", "pensare"], "душа": ["душа (душа компании)", "anima (l'anima della compagnia)"], "его": ["он (его)", "lo, suo"], "еде": ["еда", "cibo"], "едят": ["есть (нсв)", "mangiare"], "ереван": ["Ереван", "Yerevan"], "есть": ["есть", "c'è, ci sono"], "ещё": ["ещё", "ancora"], "её": ["она (её)", "la, sua"], "же": ["же", "stesso (particella enfatica)"], "живут": ["жить (нсв)", "vivere, abitare"], "жизни": ["жизнь (f.)", "vita"], "жить": ["жить (нсв)", "vivere"], "жёны": ["жена", "moglie"], "заворачивают": ["заворачивать (нсв)", "avvolgere, incartare"], "завтра": ["завтра", "domani"], "задания": ["задание", "compito, esercizio"], "заказы": ["заказ", "ordine"], "занимался": ["заниматься (нсв)", "praticare, occuparsi di"], "занятиях": ["занятие", "lezione"], "зато": ["зато", "in compenso, però"], "значения": ["значение", "significato"], "зрения": ["точка зрения", "punto di vista"], "зрители": ["зритель", "spettatore"], "и": ["и", "e"], "играют": ["играть (нсв)", "suonare, giocare"], "идея": ["идея", "idea"], "идёт": ["идти (нсв)", "andare"], "из": ["из", "da (provenienza)"], "изучения": ["изучение", "studio"], "или": ["или", "o, oppure"], "иметь": ["иметь (нсв)", "avere"], "интересные": ["интересный", "interessante"], "интересы": ["интерес", "interesse"], "интернете": ["интернет", "internet"], "интроверты": ["интроверт", "introverso"], "информацию": ["информация", "informazione"], "исполняет": ["исполнять (нсв)", "eseguire, interpretare"], "италии": ["Италия", "Italia"], "йогурт": ["йогурт", "yogurt"], "кажется": ["казаться (нсв)", "sembrare"], "как": ["как", "come"], "какой-нибудь": ["какой-нибудь", "un qualche, uno qualsiasi"], "кафе": ["кафе", "caffè, bar"], "квартира": ["квартира", "appartamento"], "квартиры": ["квартира", "appartamento"], "кино": ["кино", "cinema"], "классе": ["класс", "classe"], "классику": ["классика", "musica classica"], "классическая": ["классический", "classico"], "клиентами": ["клиент", "cliente"], "клиентов": ["клиент", "cliente"], "клиенты": ["клиент", "cliente"], "книг": ["книга", "libro"], "коллеги": ["коллега", "collega"], "комнатами": ["комната", "stanza"], "комнатой": ["комната", "stanza"], "компании": ["компания", "azienda, compagnia"], "компания": ["компания", "azienda, compagnia"], "кому-то": ["кто-то (дат. кому-то)", "a qualcuno"], "контекстах": ["контекст", "contesto"], "конце": ["конец", "fine"], "которые": ["который", "che, il quale"], "который": ["который", "che, il quale"], "красивое": ["красивый", "bello"], "круг": ["круг", "cerchia, giro"], "кто-то": ["кто-то", "qualcuno"], "курса": ["курс", "corso"], "курсе": ["курс", "corso"], "лежать": ["лежать (нсв)", "stare sdraiato"], "лететь": ["лететь (нсв)", "volare, andare in aereo"], "лидеры": ["лидер", "leader"], "лучше": ["хорошо (сравн. лучше)", "meglio"], "любил": ["любить (нсв)", "amare, piacere"], "любит": ["любить (нсв)", "amare, piacere"], "люблю": ["любить (нсв)", "amare, piacere"], "любят": ["любить (нсв)", "amare, piacere"], "люди": ["человек (мн. люди)", "persona (persone)"], "максим": ["Максим", "Maksim (nome)"], "маленькие": ["маленький", "piccolo"], "маме": ["мама", "mamma"], "мамы": ["мама", "mamma"], "мандарины": ["мандарин", "mandarino"], "марокко": ["Марокко", "Marocco"], "мегаполисе": ["мегаполис", "metropoli"], "меня": ["я (меня)", "me, mi"], "местах": ["место", "posto, luogo"], "место": ["место", "posto, luogo"], "месяца": ["месяц", "mese"], "мечтает": ["мечтать (нсв)", "sognare"], "мне": ["я (мне)", "a me, mi"], "мнения": ["мнение", "opinione"], "могло": ["мочь (нсв)", "potere"], "могу": ["мочь (нсв)", "potere"], "могут": ["мочь (нсв)", "potere"], "модели": ["модель (f.)", "modello"], "модель": ["модель (f.)", "modello"], "моей": ["мой", "mio"], "может": ["мочь (нсв)", "potere"], "можно": ["можно", "si può, è possibile"], "молодые": ["молодой", "giovane"], "молчат": ["молчать (нсв)", "tacere, stare zitto"], "момент": ["момент", "momento"], "море": ["море", "mare"], "москве": ["Москва", "Mosca"], "москвы": ["Москва", "Mosca"], "моя": ["мой", "mio"], "музыка": ["музыка", "musica"], "музыканты": ["музыкант", "musicista"], "музыкой": ["музыка", "musica"], "мы": ["мы", "noi"], "мясо": ["мясо", "carne"], "мячом": ["мяч", "palla"], "на": ["на", "su, a, in"], "надо": ["надо", "bisogna, occorre"], "надоел": ["надоесть (св)", "stufare, annoiare"], "назад": ["назад", "fa (tempo)"], "название": ["название", "nome, titolo"], "найти": ["найти (св)", "trovare"], "нам": ["мы (нам)", "a noi, ci"], "нами": ["мы (с нами)", "con noi"], "нас": ["мы (нас)", "noi, ci"], "наташи": ["Наташа", "Natasha (nome)"], "находится": ["находиться (нсв)", "trovarsi"], "начальника": ["начальник", "capo"], "наш": ["наш", "nostro"], "наша": ["наш", "nostro"], "нашем": ["наш", "nostro"], "наши": ["наш", "nostro"], "не": ["не", "non"], "неаполе": ["Неаполь", "Napoli"], "него": ["он (у него)", "lui"], "недвижимости": ["недвижимость (f.)", "immobili, mercato immobiliare"], "ней": ["она (на ней)", "essa, lei"], "некоторые": ["некоторый", "alcuni"], "нестабильно": ["нестабильно", "instabile"], "нет": ["нет", "no, non c'è"], "неё": ["она (в неё)", "essa, lei"], "ним": ["он (с ним)", "lui"], "но": ["но", "ma"], "новый": ["новый", "nuovo"], "нравится": ["нравиться (нсв)", "piacere"], "нравятся": ["нравиться (нсв)", "piacere"], "о": ["о (об)", "di, su"], "об": ["о (об)", "di, su"], "обожает": ["обожать (нсв)", "adorare"], "образом": ["образ (способом)", "modo, maniera"], "обстоятельствах": ["обстоятельство", "circostanza"], "обсуждали": ["обсуждать (нсв)", "discutere"], "обычно": ["обычно", "di solito"], "овощи": ["овощ (мн. овощи)", "verdura"], "одежде": ["одежда", "abbigliamento, vestiti"], "один": ["один", "uno"], "одна": ["один", "una"], "одни": ["одни", "alcuni"], "одного": ["один", "uno, stesso"], "одной": ["один", "una"], "однушка": ["однушка (разг.)", "monolocale"], "оливье": ["салат «Оливье»", "insalata russa"], "он": ["он", "lui"], "она": ["она", "lei"], "оптимисты": ["оптимист", "ottimista"], "остановки": ["остановка", "fermata, sosta"], "ответило": ["ответить (св)", "rispondere"], "отделе": ["отдел", "reparto"], "отдых": ["отдых", "vacanza, riposo"], "открылась": ["открыться (св)", "aprirsi"], "отмечают": ["отмечать (нсв)", "festeggiare"], "отпуск": ["отпуск", "ferie, vacanze"], "оценки": ["оценка", "valutazione, stima"], "очень": ["очень", "molto"], "папа": ["папа", "papà"], "партнёрами": ["партнёр", "partner"], "пенсионеры": ["пенсионер", "pensionato"], "пентхаус": ["пентхаус", "attico di lusso"], "пентхаусы": ["пентхаус", "attico di lusso"], "первый": ["первый", "primo"], "перфекционисты": ["перфекционист", "perfezionista"], "пишет": ["писать (нсв)", "scrivere"], "пишут": ["писать (нсв)", "scrivere"], "плаванием": ["плавание", "nuoto"], "планы": ["план", "piano, programma"], "пластик": ["пластик", "plastica"], "платье": ["платье", "vestito, abito"], "пляже": ["пляж", "spiaggia"], "по": ["по", "per, secondo, in"], "по-моему": ["по-моему", "secondo me"], "по-разному": ["по-разному", "in modi diversi"], "подарки": ["подарок", "regalo"], "позднего": ["поздний", "tardo"], "пойти": ["пойти (св)", "andare"], "пока": ["пока", "per ora, finora"], "покупатели": ["покупатель", "acquirente, cliente"], "покупают": ["покупать (нсв)", "comprare"], "польши": ["Польша", "Polonia"], "попробовать": ["попробовать (св)", "provare"], "последнем": ["последний", "ultimo"], "последних": ["последний", "ultimo"], "последствия": ["последствие", "conseguenza"], "посмотреть": ["посмотреть (св)", "guardare"], "посмотрим": ["посмотреть (св)", "guardare"], "потише": ["тихо (потише)", "più tranquillo, più silenzioso"], "потом": ["потом", "poi, dopo"], "почти": ["почти", "quasi"], "поэтому": ["поэтому", "perciò, quindi"], "появились": ["появиться (св)", "apparire, sorgere"], "празднуют": ["праздновать (нсв)", "festeggiare"], "предпочитает": ["предпочитать (нсв)", "preferire"], "предпочитаю": ["предпочитать (нсв)", "preferire"], "предпочитают": ["предпочитать (нсв)", "preferire"], "при": ["при", "in caso di, con"], "приложения": ["приложение", "app, applicazione"], "примерить": ["примерить (св)", "provare (un vestito)"], "принимаем": ["принимать (нсв)", "accettare, ricevere"], "принял": ["принять (св)", "prendere (una decisione)"], "приходят": ["приходить (нсв)", "venire"], "причинам": ["причина", "motivo, ragione"], "пришли": ["прийти (св)", "venire, arrivare"], "проблему": ["проблема", "problema"], "пробовал": ["пробовать (нсв)", "provare"], "проверяют": ["проверять (нсв)", "controllare"], "проводят": ["проводить (нсв)", "trascorrere (tempo)"], "продажи": ["продажа", "vendita"], "продукте": ["продукт", "prodotto"], "продукты": ["продукт", "prodotto"], "проект": ["проект", "progetto"], "просроченный": ["просроченный", "scaduto"], "просто": ["просто", "semplicemente"], "профессий": ["профессия", "professione"], "публика": ["публика", "pubblico"], "пятницу": ["пятница", "venerdì"], "работаем": ["работа (работать, нсв)", "lavorare"], "работают": ["работать (нсв)", "lavorare"], "работы": ["работа", "lavoro"], "разная": ["разный", "diverso, vario"], "разного": ["разный", "diverso, vario"], "разное": ["разный", "diverso, vario"], "разной": ["разный", "diverso, vario"], "разные": ["разный", "diversi, vari"], "разный": ["разный", "diverso, vario"], "разным": ["разный", "diverso, vario"], "разных": ["разный", "diversi, vari"], "районе": ["район", "quartiere, zona"], "растяжка": ["растяжка", "stretching"], "реагировала": ["реагировать (нсв)", "reagire"], "регулярно": ["регулярно", "regolarmente"], "ресторане": ["ресторан", "ristorante"], "решение": ["решение", "decisione"], "решить": ["решить (св)", "risolvere"], "риме": ["Рим", "Roma"], "рождество": ["Рождество", "Natale"], "рок": ["рок", "rock"], "россии": ["Россия", "Russia"], "ругают": ["ругать (нсв)", "criticare, sgridare"], "русского": ["русский", "russo"], "ручка": ["ручка", "penna"], "рынке": ["рынок", "mercato"], "с": ["с", "con"], "свои": ["свой", "proprio"], "сегодня": ["сегодня", "oggi"], "сегодняшнем": ["сегодняшний", "di oggi"], "сейчас": ["сейчас", "adesso, ora"], "семейные": ["семейный", "familiare"], "семье": ["семья", "famiglia"], "сериал": ["сериал", "serie TV"], "сестры": ["сестра", "sorella"], "сидят": ["сидеть (нсв)", "stare seduto, trattenersi"], "ситуации": ["ситуация", "situazione"], "ситуацию": ["ситуация", "situazione"], "ситуациях": ["ситуация", "situazione"], "сладкое": ["сладкое", "dolci"], "слова": ["слово", "parola"], "смеялись": ["смеяться (нсв)", "ridere"], "сначала": ["сначала", "prima, all'inizio"], "собрание": ["собрание", "riunione"], "совершенно": ["совершенно", "completamente"], "совсем": ["совсем", "del tutto, completamente"], "состав": ["состав", "ingredienti, composizione"], "сотрудники": ["сотрудник", "dipendente, collega"], "спектакле": ["спектакль", "spettacolo"], "спектакли": ["спектакль", "spettacolo"], "спокойно": ["спокойно", "tranquillamente"], "спокойные": ["спокойный", "tranquillo, sobrio"], "спорта": ["спорт", "sport"], "способом": ["способ", "modo, metodo"], "сравнивают": ["сравнивать (нсв)", "confrontare"], "срок": ["срок (срок годности)", "termine (data di scadenza)"], "стамбул": ["Стамбул", "Istanbul"], "стран": ["страна", "paese"], "странах": ["страна", "paese"], "студенты": ["студент", "studente"], "студии": ["студия", "monolocale"], "съесть": ["съесть (св)", "mangiare"], "твоя": ["твой", "tuo"], "тебя": ["ты (у тебя)", "te, hai"], "теннис": ["теннис", "tennis"], "теперь": ["теперь", "adesso, ormai"], "терпеть": ["терпеть не может", "non sopporta"], "тех": ["тот (в тех)", "quello (in quei)"], "тихие": ["тихий", "tranquillo, silenzioso"], "то": ["то ... то ...", "ora ... ora ..."], "товар": ["товар", "prodotto, merce"], "только": ["только", "solo"], "точки": ["точка зрения", "punto di vista"], "традиции": ["традиция", "tradizione"], "тремя": ["три", "tre"], "тренер": ["тренер", "allenatore"], "тренировках": ["тренировка", "allenamento"], "трудоголики": ["трудоголик", "stacanovista"], "трёшка": ["трёшка (разг.)", "trilocale"], "трёшки": ["трёшка (разг.)", "trilocale"], "тяжёлый": ["тяжёлый", "pesante (heavy)"], "у": ["у", "presso, da (possesso)"], "увлечения": ["увлечение", "hobby, passione"], "уже": ["уже", "già"], "ужинали": ["ужинать (нсв)", "cenare"], "улице": ["улица", "strada"], "уличные": ["уличный", "di strada"], "университете": ["университет", "università"], "упаковка": ["упаковка", "confezione"], "упаковке": ["упаковка", "confezione"], "упражнения": ["упражнение", "esercizio"], "уходят": ["уходить (нсв)", "andarsene, uscire"], "учатся": ["учиться (нсв)", "studiare"], "фасона": ["фасон", "taglio, modello"], "фильм": ["фильм", "film"], "фильме": ["фильм", "film"], "футболом": ["футбол", "calcio"], "характеру": ["характер", "carattere"], "хвалят": ["хвалить (нсв)", "lodare"], "хобби": ["хобби", "hobby"], "хотел": ["хотеть (нсв)", "volere"], "хотела": ["хотеть (нсв)", "volere"], "хочу": ["хотеть (нсв)", "volere"], "цвета": ["цвет", "colore"], "чате": ["чат", "chat"], "человека": ["человек", "persona"], "через": ["через", "via, attraverso"], "читать": ["читать (нсв)", "leggere"], "читают": ["читать (нсв)", "leggere"], "что": ["что", "che, cosa"], "что-нибудь": ["что-нибудь", "qualcosa"], "широкий": ["широкий", "ampio, vasto"], "школьники": ["школьник", "scolaro, studente"], "школьные": ["школьный", "scolastico"], "шумные": ["шумный", "rumoroso"], "экономисты": ["экономист", "economista"], "эта": ["этот", "questo"], "этажах": ["этаж", "piano"], "эти": ["этот", "questo"], "это": ["это", "questo, è"], "этой": ["этот", "questo"], "этом": ["этот", "questo"], "этот": ["этот", "questo"], "эту": ["этот", "questo"], "я": ["я", "io"], "японии": ["Япония", "Giappone"], "яркое": ["яркий", "vivace, acceso"]};
+    var glossPopover = root.querySelector("[data-gloss-popover]");
+    var activeGlossEl = null;
+
+    function closeGlossPopover() {
+      if (glossPopover) glossPopover.classList.remove("is-visible");
+      if (activeGlossEl) {
+        activeGlossEl.classList.remove("is-active");
+        activeGlossEl = null;
+      }
+    }
+
+    function openGlossPopover(wordEl, key) {
+      if (!glossPopover) return;
+      var entry = CR_DICT[key];
+      if (!entry) return;
+      if (activeGlossEl === wordEl) {
+        closeGlossPopover();
+        return;
+      }
+      closeAllMenus();
+      closeGlossPopover();
+      activeGlossEl = wordEl;
+      wordEl.classList.add("is-active");
+
+      glossPopover.querySelector(".cr-gloss-lemma").textContent = entry[0];
+      glossPopover.querySelector(".cr-gloss-trans").textContent = entry[1];
+      glossPopover.style.left = "0px";
+      glossPopover.style.top = "0px";
+      glossPopover.classList.add("is-visible");
+
+      var contRect = root.getBoundingClientRect();
+      var wordRect = wordEl.getBoundingClientRect();
+      var popRect = glossPopover.getBoundingClientRect();
+
+      var left = (wordRect.left - contRect.left) + (wordRect.width / 2) - (popRect.width / 2);
+      var maxLeft = contRect.width - popRect.width - 12;
+      if (left < 12) left = 12;
+      if (left > maxLeft) left = Math.max(12, maxLeft);
+
+      var top = (wordRect.top - contRect.top) - popRect.height - 8;
+      if (top < 8) {
+        top = (wordRect.bottom - contRect.top) + 8;
+      }
+      glossPopover.style.left = Math.round(left) + "px";
+      glossPopover.style.top = Math.round(top) + "px";
+    }
+
+    function wrapRussianWords(el) {
+      var wordPat = /[А-Яа-яЁё]+(?:-[А-Яа-яЁё]+)*/g;
+      var nodes = Array.prototype.slice.call(el.childNodes);
+      nodes.forEach(function(node) {
+        if (node.nodeType === 3) {
+          var text = node.nodeValue;
+          if (!wordPat.test(text)) return;
+          wordPat.lastIndex = 0;
+          var frag = document.createDocumentFragment();
+          var lastIdx = 0;
+          var match;
+          while ((match = wordPat.exec(text)) !== null) {
+            if (match.index > lastIdx) {
+              frag.appendChild(document.createTextNode(text.slice(lastIdx, match.index)));
+            }
+            var rawWord = match[0];
+            var key = rawWord.toLowerCase();
+            if (CR_DICT[key]) {
+              var span = document.createElement("span");
+              span.className = "cr-gloss-word";
+              span.setAttribute("data-word", key);
+              span.textContent = rawWord;
+              frag.appendChild(span);
+            } else {
+              frag.appendChild(document.createTextNode(rawWord));
+            }
+            lastIdx = match.index + rawWord.length;
+          }
+          if (lastIdx < text.length) {
+            frag.appendChild(document.createTextNode(text.slice(lastIdx)));
+          }
+          el.replaceChild(frag, node);
+        } else if (node.nodeType === 1) {
+          if (node.classList.contains("cr-num") || node.classList.contains("cr-gap-slot") || node.classList.contains("cr-model-label")) return;
+          wrapRussianWords(node);
+        }
+      });
+    }
+
+    root.querySelectorAll(".cr-sentence, .cr-footnote, .cr-model-box").forEach(wrapRussianWords);
+
+    root.addEventListener("click", function(e) {
+      var wEl = e.target.closest(".cr-gloss-word");
+      if (wEl) {
+        e.preventDefault();
+        e.stopPropagation();
+        openGlossPopover(wEl, wEl.getAttribute("data-word"));
+        return;
+      }
+      if (!e.target.closest("[data-gloss-popover]")) {
+        closeGlossPopover();
+      }
+    }, false);
+
+    document.addEventListener("click", function(e) {
+      if (!e.target.closest(".cr-dropdown")) closeAllMenus();
+      if (!e.target.closest(".cr-gloss-word") && !e.target.closest("[data-gloss-popover]")) closeGlossPopover();
+    });
+    document.addEventListener("keydown", function(e) {
+      if (e.key === "Escape") { closeAllMenus(); closeGlossPopover(); }
+    });
+
+    // Защита от закрытия попапа Tilda на границе виджета (capture: false)
+    root.addEventListener("click", function(e) {
+      if (!e.target.closest(".cr-dropdown")) closeAllMenus();
+      e.stopPropagation();
+    }, false);
+
+    updateCounters();
+  }
+
+  function bootAll() {
+    document.querySelectorAll(".cr-widget").forEach(initWidget);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", bootAll);
+  } else {
+    bootAll();
+  }
+})();
+</script>
+</body>
+</html>
